@@ -71,7 +71,7 @@ Reply to this email with feedback — it changes tomorrow's issue.
    and credit; quote only short passages whose exact wording you have verified.
    Verify every URL resolves.
 5. DELIVER: send via Zapier Gmail `message` action (HTML body) to all recipients in
-   PREFERENCES.md (currently jamousjad@gmail.com, ahmed.oudah@1001.tv,
+   PREFERENCES.md (currently jad.jamous@1001.tv, ahmed.oudah@1001.tv,
    bashar.kadhim@1001.tv — one send, all in the `to` list).
    Fallback if send fails: create a Gmail draft via the direct connector and flag it.
    After sending, confirm it landed with an `in:sent` search for the subject; a

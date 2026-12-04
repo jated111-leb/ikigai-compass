@@ -1,4 +1,4 @@
-# Reader Preferences — Jad (jamousjad@gmail.com)
+# Reader Preferences — Jad (jad.jamous@1001.tv)
 
 The curation step reads this file every morning. It is the newsletter's memory.
 Update it whenever Jad gives feedback; never delete history — append to the log.
@@ -21,8 +21,10 @@ Update it whenever Jad gives feedback; never delete history — append to the lo
   technology, history that reframes the present.
 - **Podcasts**: why-listen blurbs — guest, topic, and an honest 2-sentence verdict on
   whether it deserves queue time. Honest means sometimes "skippable."
-- **Delivery**: email, daily ~6:00 AM Beirut. Recipients (updated 2026-07-27):
-  jamousjad@gmail.com, ahmed.oudah@1001.tv, bashar.kadhim@1001.tv.
+- **Delivery**: email, daily ~6:00 AM Beirut. Recipients (updated 2026-12-04):
+  jad.jamous@1001.tv, ahmed.oudah@1001.tv, bashar.kadhim@1001.tv.
+  Do NOT send to Jad's personal gmail: Claude Code's built-in privacy plugin blocks
+  any send that lists it next to other people's addresses.
 - **Intellectual register**: 3QD-level. Assume a smart, curious reader; never explain
   what a transformer is; do explain what's genuinely new or contested.
 
@@ -39,6 +41,16 @@ Update it whenever Jad gives feedback; never delete history — append to the lo
 7. It is acceptable — encouraged — to say "quiet day on X" rather than pad.
 
 ## Feedback log (append-only, newest first)
+
+- 2026-12-04 — Jad (in chat): sends had been blocked since 2026-11-22 by Claude Code's
+  built-in privacy plugin (cc-plugin-privacy@builtin), which refuses any tool call that
+  puts his personal gmail beside other addresses. He chose: **"send it to my 1001 email
+  not my personal one"**, and **"send the whole backlog of newsletters"**. Actioned:
+  recipient list is now jad.jamous@1001.tv, ahmed.oudah@1001.tv, bashar.kadhim@1001.tv;
+  backlog #113 and #114 sent the same day with a delayed-delivery editor's note (no
+  issues were written 2026-11-24 to 2026-12-04 while sending was blocked). Reply check
+  now searches `subject:"Re: The Daily Compass"` so Jad's replies from his 1001 mailbox
+  are not filtered out.
 
 - 2026-10-20 — Jad (in chat, sharing a screenshot of the "the service that normally
   sends this email is still at its monthly limit…" editor's note): **"can you fix

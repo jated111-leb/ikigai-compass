@@ -38,7 +38,7 @@ rebuilt around one reader's interests and delivered by an autonomous agent every
                     │ 2. CURATE    score vs newsletter/PREFERENCES.md;
                     │              dedupe vs recent issues; pick winners
                     │ 3. COMPOSE   per newsletter/EDITORIAL_SPEC.md
-                    │ 4. DELIVER   Gmail → jamousjad@gmail.com
+                    │ 4. DELIVER   Gmail → jad.jamous@1001.tv
                     │ 5. ARCHIVE   commit issue to newsletter/issues/
                     ▼
               feedback (email replies / chat) ──▶ PREFERENCES.md updates
@@ -56,7 +56,7 @@ rebuilt around one reader's interests and delivered by an autonomous agent every
 
 ## Delivery decisions (confirmed with Jad, 2026-07-12)
 
-- **Channel**: email to jamousjad@gmail.com
+- **Channel**: email (recipients in PREFERENCES.md)
 - **Schedule**: daily, ~6:00 AM Beirut time (cron `0 3 * * *` UTC during EEST; shift to
   `0 4 * * *` when Lebanon leaves summer time)
 - **Format**: hybrid intelligence brief, 15–20 min read (rich variant)
